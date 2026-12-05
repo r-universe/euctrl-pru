@@ -5,9 +5,33 @@
 [submodule "HexAeroR"]
 	path = HexAeroR
 	url = https://github.com/euctrl-pru/hexaeror
+[submodule "airac"]
+	path = airac
+	url = https://github.com/eurocontrol/airac
+[submodule "aiuportal"]
+	path = aiuportal
+	url = https://github.com/euctrl-pru/aiuportal
+[submodule "aviodebris"]
+	path = aviodebris
+	url = https://github.com/euctrl-pru/aviodebris
+[submodule "ectrlplot"]
+	path = ectrlplot
+	url = https://github.com/euctrl-pru/ectrlplot
 [submodule "eurocontrol"]
 	path = eurocontrol
 	url = https://github.com/eurocontrol/eurocontrol
 [submodule "nvctr"]
 	path = nvctr
 	url = https://github.com/euctrl-pru/nvctr
+[submodule "pockethostr"]
+	path = pockethostr
+	url = https://github.com/euctrl-pru/pockethostr
+[submodule "pocketlogR"]
+	path = pocketlogR
+	url = https://github.com/euctrl-pru/pocketlogR
+[submodule "pruatlas"]
+	path = pruatlas
+	url = https://github.com/euctrl-pru/pruatlas
+[submodule "trrrj"]
+	path = trrrj
+	url = https://github.com/euctrl-pru/trrrj
