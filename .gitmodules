@@ -5,9 +5,6 @@
 [submodule "HexAeroR"]
 	path = HexAeroR
 	url = https://github.com/euctrl-pru/hexaeror
-[submodule "airac"]
-	path = airac
-	url = https://github.com/eurocontrol/airac
 [submodule "aiuportal"]
 	path = aiuportal
 	url = https://github.com/euctrl-pru/aiuportal
@@ -17,9 +14,6 @@
 [submodule "ectrlplot"]
 	path = ectrlplot
 	url = https://github.com/euctrl-pru/ectrlplot
-[submodule "eurocontrol"]
-	path = eurocontrol
-	url = https://github.com/eurocontrol/eurocontrol
 [submodule "nvctr"]
 	path = nvctr
 	url = https://github.com/euctrl-pru/nvctr
